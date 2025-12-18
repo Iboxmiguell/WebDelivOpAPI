@@ -1,0 +1,6 @@
+@WebDelivOpAPI_HostAddress = http://localhost:5230
+
+GET {{WebDelivOpAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
